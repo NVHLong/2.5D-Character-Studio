@@ -1,0 +1,1200 @@
+{
+  "profile": "wolf_lab",
+  "version": "wolf_01_v1",
+  "character": "A",
+  "playback_mode": "pre_rendered_cpu_from_hierarchical_rig_and_soft_mesh",
+  "fps": 20,
+  "frame_duration_ms": 50,
+  "source_size": [
+    415,
+    732
+  ],
+  "canvas_size": [
+    675,
+    840
+  ],
+  "visible_layer_count": 36,
+  "skeleton_bone_count": 34,
+  "soft_meshes": {
+    "hair_back": {
+      "bones": [
+        "hair_back_root",
+        "hair_back_tip"
+      ],
+      "vertices": 225,
+      "triangles": 392
+    },
+    "tail": {
+      "bones": [
+        "tail_root",
+        "tail_mid",
+        "tail_tip"
+      ],
+      "vertices": 84,
+      "triangles": 132
+    },
+    "scarf_tail": {
+      "bones": [
+        "scarf_tail_root",
+        "scarf_tail_tip"
+      ],
+      "vertices": 56,
+      "triangles": 84
+    },
+    "jacket_flap_R": {
+      "bones": [
+        "jacket_flap_R_root",
+        "jacket_flap_R_tip"
+      ],
+      "vertices": 70,
+      "triangles": 108
+    },
+    "jacket_flap_L": {
+      "bones": [
+        "jacket_flap_L_root",
+        "jacket_flap_L_tip"
+      ],
+      "vertices": 35,
+      "triangles": 48
+    },
+    "hair_side_R": {
+      "bones": [
+        "hair_side_R_root",
+        "hair_side_R_tip"
+      ],
+      "vertices": 48,
+      "triangles": 70
+    },
+    "hair_side_L": {
+      "bones": [
+        "hair_side_L_root",
+        "hair_side_L_tip"
+      ],
+      "vertices": 54,
+      "triangles": 80
+    }
+  },
+  "bones": [
+    {
+      "name": "hair_back",
+      "parent": "head",
+      "pixels": 44395,
+      "z": 5,
+      "material": "hair",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        171.38,
+        136.72
+      ],
+      "tip": [
+        171.38,
+        331.52
+      ],
+      "layer_file": "layers/hair_back.png"
+    },
+    {
+      "name": "tail",
+      "parent": "hips",
+      "pixels": 38160,
+      "z": 8,
+      "material": "fur",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        169.21,
+        545.18
+      ],
+      "tip": [
+        21.72,
+        539.72
+      ],
+      "layer_file": "layers/tail.png"
+    },
+    {
+      "name": "scarf_tail",
+      "parent": "scarf_neck",
+      "pixels": 8348,
+      "z": 12,
+      "material": "cloth_soft",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        186.08,
+        320.74
+      ],
+      "tip": [
+        119.65,
+        406.58
+      ],
+      "layer_file": "layers/scarf_tail.png"
+    },
+    {
+      "name": "sleeve_R",
+      "parent": "torso",
+      "pixels": 5080,
+      "z": 16,
+      "material": "cloth_soft",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        305.8,
+        353.9
+      ],
+      "tip": [
+        327.0,
+        412.94
+      ],
+      "layer_file": "layers/sleeve_R.png"
+    },
+    {
+      "name": "forearm_R",
+      "parent": "sleeve_R",
+      "pixels": 1320,
+      "z": 18,
+      "material": "skin",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        321.63,
+        414.1
+      ],
+      "tip": [
+        321.63,
+        431.32
+      ],
+      "layer_file": "layers/forearm_R.png"
+    },
+    {
+      "name": "glove_R",
+      "parent": "forearm_R",
+      "pixels": 9341,
+      "z": 20,
+      "material": "leather",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        333.09,
+        432.2
+      ],
+      "tip": [
+        355.29,
+        487.3
+      ],
+      "layer_file": "layers/glove_R.png"
+    },
+    {
+      "name": "thigh_R",
+      "parent": "hips",
+      "pixels": 13596,
+      "z": 24,
+      "material": "skin",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        311.06,
+        468.48
+      ],
+      "tip": [
+        311.06,
+        538.14
+      ],
+      "layer_file": "layers/thigh_R.png"
+    },
+    {
+      "name": "shin_R",
+      "parent": "thigh_R",
+      "pixels": 17068,
+      "z": 26,
+      "material": "skin",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        314.47,
+        547.65
+      ],
+      "tip": [
+        314.47,
+        616.62
+      ],
+      "layer_file": "layers/shin_R.png"
+    },
+    {
+      "name": "boot_R",
+      "parent": "shin_R",
+      "pixels": 39933,
+      "z": 28,
+      "material": "leather",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        353.5,
+        717.5
+      ],
+      "tip": [
+        334.77,
+        622.83
+      ],
+      "layer_file": "layers/boot_R.png"
+    },
+    {
+      "name": "thigh_L",
+      "parent": "hips",
+      "pixels": 4916,
+      "z": 30,
+      "material": "skin",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        214.71,
+        497.06
+      ],
+      "tip": [
+        214.71,
+        535.33
+      ],
+      "layer_file": "layers/thigh_L.png"
+    },
+    {
+      "name": "thigh_strap_L",
+      "parent": "thigh_L",
+      "pixels": 4714,
+      "z": 32,
+      "material": "leather",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        203.62,
+        503.02
+      ],
+      "tip": [
+        203.62,
+        530.11
+      ],
+      "layer_file": "layers/thigh_strap_L.png"
+    },
+    {
+      "name": "shin_L",
+      "parent": "thigh_L",
+      "pixels": 18936,
+      "z": 34,
+      "material": "skin",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        190.97,
+        543.01
+      ],
+      "tip": [
+        190.97,
+        617.33
+      ],
+      "layer_file": "layers/shin_L.png"
+    },
+    {
+      "name": "boot_L",
+      "parent": "shin_L",
+      "pixels": 38824,
+      "z": 36,
+      "material": "leather",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        166.5,
+        721.0
+      ],
+      "tip": [
+        163.12,
+        624.12
+      ],
+      "layer_file": "layers/boot_L.png"
+    },
+    {
+      "name": "shorts",
+      "parent": "hips",
+      "pixels": 16498,
+      "z": 40,
+      "material": "apparel_dark",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        260.0,
+        470.35
+      ],
+      "tip": [
+        266.19,
+        465.25
+      ],
+      "layer_file": "layers/shorts.png"
+    },
+    {
+      "name": "shirt_inner",
+      "parent": "torso",
+      "pixels": 16736,
+      "z": 44,
+      "material": "cloth_soft",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        260.0,
+        448.5
+      ],
+      "tip": [
+        266.27,
+        370.12
+      ],
+      "layer_file": "layers/shirt_inner.png"
+    },
+    {
+      "name": "belt",
+      "parent": "hips",
+      "pixels": 5235,
+      "z": 48,
+      "material": "metal_rigid",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        260.0,
+        470.35
+      ],
+      "tip": [
+        260.11,
+        435.88
+      ],
+      "layer_file": "layers/belt.png"
+    },
+    {
+      "name": "jacket_flap_R",
+      "parent": "torso",
+      "pixels": 8828,
+      "z": 52,
+      "material": "cloth_soft",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        294.54,
+        309.0
+      ],
+      "tip": [
+        294.54,
+        432.0
+      ],
+      "layer_file": "layers/jacket_flap_R.png"
+    },
+    {
+      "name": "jacket_flap_L",
+      "parent": "torso",
+      "pixels": 10153,
+      "z": 54,
+      "material": "cloth_soft",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        233.12,
+        345.8
+      ],
+      "tip": [
+        233.12,
+        417.96
+      ],
+      "layer_file": "layers/jacket_flap_L.png"
+    },
+    {
+      "name": "pouch",
+      "parent": "hips",
+      "pixels": 8635,
+      "z": 58,
+      "material": "leather",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        260.0,
+        470.35
+      ],
+      "tip": [
+        209.73,
+        438.12
+      ],
+      "layer_file": "layers/pouch.png"
+    },
+    {
+      "name": "sleeve_L",
+      "parent": "torso",
+      "pixels": 21211,
+      "z": 62,
+      "material": "cloth_soft",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        196.53,
+        340.93
+      ],
+      "tip": [
+        141.78,
+        418.68
+      ],
+      "layer_file": "layers/sleeve_L.png"
+    },
+    {
+      "name": "forearm_L",
+      "parent": "sleeve_L",
+      "pixels": 3393,
+      "z": 64,
+      "material": "skin",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        169.04,
+        414.62
+      ],
+      "tip": [
+        161.21,
+        437.41
+      ],
+      "layer_file": "layers/forearm_L.png"
+    },
+    {
+      "name": "glove_L",
+      "parent": "forearm_L",
+      "pixels": 20756,
+      "z": 66,
+      "material": "leather",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        163.08,
+        438.7
+      ],
+      "tip": [
+        151.81,
+        512.3
+      ],
+      "layer_file": "layers/glove_L.png"
+    },
+    {
+      "name": "scarf_neck",
+      "parent": "torso",
+      "pixels": 18594,
+      "z": 70,
+      "material": "cloth_soft",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        269.75,
+        305.0
+      ],
+      "tip": [
+        249.04,
+        360.0
+      ],
+      "layer_file": "layers/scarf_neck.png"
+    },
+    {
+      "name": "ear_R",
+      "parent": "head",
+      "pixels": 11501,
+      "z": 74,
+      "material": "fur",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        322.72,
+        82.62
+      ],
+      "tip": [
+        363.5,
+        30.5
+      ],
+      "layer_file": "layers/ear_R.png"
+    },
+    {
+      "name": "ear_L",
+      "parent": "head",
+      "pixels": 26950,
+      "z": 76,
+      "material": "fur",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        228.4,
+        94.86
+      ],
+      "tip": [
+        180.0,
+        14.0
+      ],
+      "layer_file": "layers/ear_L.png"
+    },
+    {
+      "name": "face_base",
+      "parent": "head",
+      "pixels": 25298,
+      "z": 80,
+      "material": "skin",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        269.75,
+        307.5
+      ],
+      "tip": [
+        266.56,
+        215.1
+      ],
+      "layer_file": "layers/face_base.png"
+    },
+    {
+      "name": "mouth",
+      "parent": "head",
+      "pixels": 86,
+      "z": 82,
+      "material": "skin",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        284.56,
+        284.26
+      ],
+      "tip": [
+        284.56,
+        282.5
+      ],
+      "layer_file": "layers/mouth.png"
+    },
+    {
+      "name": "eye_L_iris",
+      "parent": "head",
+      "pixels": 7507,
+      "z": 84,
+      "material": "eye",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        232.31,
+        244.69
+      ],
+      "tip": [
+        232.31,
+        217.0
+      ],
+      "layer_file": "layers/eye_L_iris.png"
+    },
+    {
+      "name": "eye_L_lash",
+      "parent": "head",
+      "pixels": 2626,
+      "z": 86,
+      "material": "eye",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        223.87,
+        228.93
+      ],
+      "tip": [
+        223.87,
+        217.0
+      ],
+      "layer_file": "layers/eye_L_lash.png"
+    },
+    {
+      "name": "eye_R_iris",
+      "parent": "head",
+      "pixels": 4114,
+      "z": 88,
+      "material": "eye",
+      "source_kind": "auto",
+      "needs_review": false,
+      "pivot": [
+        319.84,
+        245.5
+      ],
+      "tip": [
+        319.84,
+        219.5
+      ],
+      "layer_file": "layers/eye_R_iris.png"
+    },
+    {
+      "name": "eye_R_lash",
+      "parent": "head",
+      "pixels": 2106,
+      "z": 90,
+      "material": "eye",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        327.03,
+        233.03
+      ],
+      "tip": [
+        327.03,
+        219.5
+      ],
+      "layer_file": "layers/eye_R_lash.png"
+    },
+    {
+      "name": "brow_L",
+      "parent": "head",
+      "pixels": 132,
+      "z": 92,
+      "material": "hair",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        254.44,
+        199.78
+      ],
+      "tip": [
+        254.44,
+        197.5
+      ],
+      "layer_file": "layers/brow_L.png"
+    },
+    {
+      "name": "brow_R",
+      "parent": "head",
+      "pixels": 417,
+      "z": 94,
+      "material": "hair",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        323.69,
+        209.09
+      ],
+      "tip": [
+        323.69,
+        202.0
+      ],
+      "layer_file": "layers/brow_R.png"
+    },
+    {
+      "name": "hair_side_R",
+      "parent": "head",
+      "pixels": 10317,
+      "z": 96,
+      "material": "hair",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        353.87,
+        232.44
+      ],
+      "tip": [
+        353.87,
+        322.04
+      ],
+      "layer_file": "layers/hair_side_R.png"
+    },
+    {
+      "name": "hair_side_L",
+      "parent": "head",
+      "pixels": 29386,
+      "z": 98,
+      "material": "hair",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        170.9,
+        230.28
+      ],
+      "tip": [
+        170.9,
+        335.48
+      ],
+      "layer_file": "layers/hair_side_L.png"
+    },
+    {
+      "name": "hair_front",
+      "parent": "head",
+      "pixels": 122095,
+      "z": 100,
+      "material": "hair",
+      "source_kind": "refined_boundary",
+      "needs_review": false,
+      "pivot": [
+        266.31,
+        92.32
+      ],
+      "tip": [
+        266.31,
+        231.12
+      ],
+      "layer_file": "layers/hair_front.png"
+    }
+  ],
+  "skeleton_bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "pivot": [
+        260.0,
+        719.25
+      ],
+      "tip": [
+        260.0,
+        470.35
+      ],
+      "kind": "structural"
+    },
+    {
+      "name": "hips",
+      "parent": "root",
+      "pivot": [
+        260.0,
+        470.35
+      ],
+      "tip": [
+        260.0,
+        448.5
+      ],
+      "kind": "structural"
+    },
+    {
+      "name": "torso",
+      "parent": "hips",
+      "pivot": [
+        260.0,
+        448.5
+      ],
+      "tip": [
+        269.75,
+        307.5
+      ],
+      "kind": "structural"
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "pivot": [
+        269.75,
+        307.5
+      ],
+      "tip": [
+        269.75,
+        197.5
+      ],
+      "kind": "structural"
+    },
+    {
+      "name": "boot_L",
+      "parent": "root",
+      "pivot": [
+        166.5,
+        721.0
+      ],
+      "tip": [
+        163.12,
+        624.12
+      ],
+      "kind": "limb_anchor"
+    },
+    {
+      "name": "boot_R",
+      "parent": "root",
+      "pivot": [
+        353.5,
+        717.5
+      ],
+      "tip": [
+        334.77,
+        622.83
+      ],
+      "kind": "limb_anchor"
+    },
+    {
+      "name": "thigh_L",
+      "parent": "hips",
+      "pivot": [
+        214.71,
+        497.06
+      ],
+      "tip": [
+        214.71,
+        535.33
+      ],
+      "kind": "limb"
+    },
+    {
+      "name": "shin_L",
+      "parent": "thigh_L",
+      "pivot": [
+        190.97,
+        543.01
+      ],
+      "tip": [
+        190.97,
+        617.33
+      ],
+      "kind": "limb"
+    },
+    {
+      "name": "thigh_R",
+      "parent": "hips",
+      "pivot": [
+        311.06,
+        468.48
+      ],
+      "tip": [
+        311.06,
+        538.14
+      ],
+      "kind": "limb"
+    },
+    {
+      "name": "shin_R",
+      "parent": "thigh_R",
+      "pivot": [
+        314.47,
+        547.65
+      ],
+      "tip": [
+        314.47,
+        616.62
+      ],
+      "kind": "limb"
+    },
+    {
+      "name": "tail_root",
+      "parent": "hips",
+      "pivot": [
+        169.21,
+        547.0
+      ],
+      "tip": [
+        107.47,
+        552.46
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "tail_mid",
+      "parent": "tail_root",
+      "pivot": [
+        107.47,
+        552.46
+      ],
+      "tip": [
+        56.02,
+        548.82
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "tail_tip",
+      "parent": "tail_mid",
+      "pivot": [
+        56.02,
+        548.82
+      ],
+      "tip": [
+        16.58,
+        537.9
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "scarf_neck",
+      "parent": "torso",
+      "pivot": [
+        269.75,
+        305.0
+      ],
+      "tip": [
+        249.04,
+        360.0
+      ],
+      "kind": "apparel"
+    },
+    {
+      "name": "scarf_tail_root",
+      "parent": "scarf_neck",
+      "pivot": [
+        187.9,
+        320.74
+      ],
+      "tip": [
+        151.5,
+        377.0
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "scarf_tail_tip",
+      "parent": "scarf_tail_root",
+      "pivot": [
+        151.5,
+        377.0
+      ],
+      "tip": [
+        116.92,
+        408.9
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "jacket_flap_L_root",
+      "parent": "torso",
+      "pivot": [
+        226.5,
+        347.56
+      ],
+      "tip": [
+        226.5,
+        386.28
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "jacket_flap_L_tip",
+      "parent": "jacket_flap_L_root",
+      "pivot": [
+        226.5,
+        386.28
+      ],
+      "tip": [
+        226.5,
+        419.72
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "jacket_flap_R_root",
+      "parent": "torso",
+      "pivot": [
+        272.0,
+        312.0
+      ],
+      "tip": [
+        272.0,
+        378.0
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "jacket_flap_R_tip",
+      "parent": "jacket_flap_R_root",
+      "pivot": [
+        272.0,
+        378.0
+      ],
+      "tip": [
+        272.0,
+        435.0
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "sleeve_L",
+      "parent": "torso",
+      "pivot": [
+        196.53,
+        340.93
+      ],
+      "tip": [
+        141.78,
+        418.68
+      ],
+      "kind": "arm_wave"
+    },
+    {
+      "name": "forearm_L",
+      "parent": "sleeve_L",
+      "pivot": [
+        169.04,
+        414.62
+      ],
+      "tip": [
+        161.21,
+        437.41
+      ],
+      "kind": "arm_wave"
+    },
+    {
+      "name": "glove_L",
+      "parent": "forearm_L",
+      "pivot": [
+        163.08,
+        438.7
+      ],
+      "tip": [
+        151.81,
+        512.3
+      ],
+      "kind": "arm_wave"
+    },
+    {
+      "name": "sleeve_R",
+      "parent": "torso",
+      "pivot": [
+        305.8,
+        353.9
+      ],
+      "tip": [
+        327.0,
+        412.94
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "forearm_R",
+      "parent": "sleeve_R",
+      "pivot": [
+        321.63,
+        414.1
+      ],
+      "tip": [
+        321.63,
+        431.32
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "glove_R",
+      "parent": "forearm_R",
+      "pivot": [
+        333.09,
+        432.2
+      ],
+      "tip": [
+        355.29,
+        487.3
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "ear_L",
+      "parent": "head",
+      "pivot": [
+        228.4,
+        94.86
+      ],
+      "tip": [
+        180.0,
+        14.0
+      ],
+      "kind": "ear"
+    },
+    {
+      "name": "ear_R",
+      "parent": "head",
+      "pivot": [
+        322.72,
+        82.62
+      ],
+      "tip": [
+        363.5,
+        30.5
+      ],
+      "kind": "ear"
+    },
+    {
+      "name": "hair_back_root",
+      "parent": "head",
+      "pivot": [
+        222.5,
+        136.72
+      ],
+      "tip": [
+        222.5,
+        243.86
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "hair_back_tip",
+      "parent": "hair_back_root",
+      "pivot": [
+        222.5,
+        243.86
+      ],
+      "tip": [
+        222.5,
+        336.39
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "hair_side_L_root",
+      "parent": "head",
+      "pivot": [
+        178.5,
+        230.28
+      ],
+      "tip": [
+        178.5,
+        288.14
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "hair_side_L_tip",
+      "parent": "hair_side_L_root",
+      "pivot": [
+        178.5,
+        288.14
+      ],
+      "tip": [
+        178.5,
+        338.11
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "hair_side_R_root",
+      "parent": "head",
+      "pivot": [
+        346.0,
+        232.44
+      ],
+      "tip": [
+        346.0,
+        281.72
+      ],
+      "kind": "soft_chain"
+    },
+    {
+      "name": "hair_side_R_tip",
+      "parent": "hair_side_R_root",
+      "pivot": [
+        346.0,
+        281.72
+      ],
+      "tip": [
+        346.0,
+        324.28
+      ],
+      "kind": "soft_chain"
+    }
+  ],
+  "metrics": {
+    "idle": {
+      "clip": "idle",
+      "frames_count": 60,
+      "fps": 20,
+      "duration_sec": 3.0,
+      "flipped_triangles_total": 0,
+      "max_heel_slip_px": 0.0,
+      "loop_seam_mean_abs_diff": 1.642
+    },
+    "wave": {
+      "clip": "wave",
+      "frames_count": 60,
+      "fps": 20,
+      "duration_sec": 3.0,
+      "flipped_triangles_total": 0,
+      "max_heel_slip_px": 0.0,
+      "loop_seam_mean_abs_diff": 1.607
+    },
+    "combined": {
+      "clip": "combined",
+      "frames_count": 110,
+      "fps": 20,
+      "duration_sec": 5.5,
+      "flipped_triangles_total": 0,
+      "max_heel_slip_px": 0.0,
+      "loop_seam_mean_abs_diff": 1.862
+    }
+  }
+}

@@ -1,0 +1,114 @@
+﻿skill,file,sha256,summary,integrated
+codeart2d,ambient_bake.py,f0d67d9964da6dd8c40a4e57621ec8e9559fa16a38d6c96f5e3b5c3fc4d79588,Bake periodic ambient motion into frames of a static plate (codeart2d; no image model).,False
+codeart2d,autotile_build.py,9a8a8146ad8b965a746998e30463197e4ae3fa6d751621c8bc4c23d907d743b5,"Build seam-proven autotile sets from a codeart2d material spec (code-drawn, no image model).",False
+codeart2d,codeart_core.py,a4331a997f190b6894e1f915b41b5510e9e2c801ab0999b36f1d3ddbc1c091c0,Shared library for the codeart2d skill: code-authored 2D game art.,False
+codeart2d,forge_core.py,801dcfe8ab856245fba28f0fc222e4b92cddee48793baea6e083b192611f0ecd,Shared core for the Agent Sprite Forge skills (API version 1.2).,False
+codeart2d,forge_nav.py,e50ec3a86b1075c61e91e6f8b8b8ae7081732e60cc87b988ac22e65465021ed7,"Map collision and navigation for every map tool: one blocking set, one rule book.",False
+codeart2d,forge_schema.py,ac2ce52eade3b1bc6dac15b453f59f8c87463c0d8bc3653c3cb5c6e8fdc83b33,"A JSON Schema Draft 2020-12 evaluator for the forge contracts, standard library only.",False
+codeart2d,fx_build.py,f65f893ab11815edcbe1e8ea17ee7af791bcbd107ee5dfdd6d3d5a0b239768e6,"Bake code-drawn game FX from a codeart2d.fx.v1 spec (codeart2d, no image model).",False
+codeart2d,fx_verify.mjs,90205486ae456aded60471849cd76fcb0a9157be141a32e823524011452892c3,,False
+codeart2d,layout_build.py,685867bf293b13258c5eb591bdc5dd0bdc3f44bbe7300a60da558b838355b392,Build a playable top-down map from a code-art layout spec (codeart2d; no image model).,False
+codeart2d,parallax_build.py,13387870652a8724b41fd642db99fcd3226e9add327620d4dd1f5c9850c686b0,Build stylised parallax layers from a code-art spec (codeart2d; no image model).,False
+codeart2d,pixel_qa.py,9697871b49483162fac055cdde186f276f5a35b8b67a3bd07a2a66b5cb06fef5,"Pixel-art QA for PNG frames: metrics, palette and outline gates, grid detection, review sheet.",False
+codeart2d,render_pixelspec.py,717318dc8ae3789c91068b0780b1014cc941c6230d88b10842d02d89187ba703,Render a PixelSpec (codeart2d.pixelspec.v1) into checked 8-bit RGBA pixel-art frames.,False
+codeart2d,rig_animate.py,f2f766e4491633ba736cb7b12d22035166d1160252635448a914c479808f23b7,"Animate a code-art SVG rig into game frames (codeart2d, no image model).",False
+codeart2d,svg_render.py,a3d55a437392cf251c4af23f5c169eb1a4b3070321a6b62b0283971561637c58,"Render, lint and check portable SVG code art (codeart2d).",False
+generate2dmap,build_motion_mask.py,57a6e31c93e527dcc16dad8dda9f6b6bf707493ac1d705fbac8a90f1f565ad18,Build the motion mask of a masked environment loop from a motion plan (generate2dmap.motion_plan.v1).,False
+generate2dmap,build_scene_preview.py,450075e3b8be9f8abb7708cc58ecd9318e01c96df411f4228fa3c085f43eb440,Build a single-file playable preview of a map_bundle.v2 scene (preview.html).,False
+generate2dmap,compose_layered_preview.py,daf9a2c63b5577496a0811e5dde0d59b23348348bf33778288f03824528bfd19,Compose a flattened layered-map preview from a base image and prop placements.,False
+generate2dmap,conform_background.py,0aeb08d39f1d37c95d8b2bbee2466f8698a91fae7655c04ab713b544f3d8268a,"Conform a background painting to a target size, and check subject margins per screen aspect.",False
+generate2dmap,edit_locality_check.py,44160ea62b789bb158055f3eef31df40b725f580f682f5a24c1e239517345d3e,Check that a plate variant (an edit of an accepted plate) changed only where it was allowed to.,False
+generate2dmap,export_godot.py,53aa1cdaf411c7e16af10fe39e35f3f1b5637eb51ba6a222ef3ce0f3c54996e3,Export a map bundle (generate2dmap.map_bundle.v2) to Godot 4.3+ text resources.,False
+generate2dmap,export_ldtk.py,1ed5f8bae5fb7103bb53a283386256cdda134d9bfbf2e490d47363e2af991fff,Export a map bundle (generate2dmap.map_bundle.v2) to an LDtk project (JSON 1.5.3).,False
+generate2dmap,export_tiled.py,31108fd5839dd6d760a8aaf6875d77cb0246d18f3a76a918998b595e7efbf835,"Export a map bundle to Tiled 1.10 JSON (TMJ) with TSX tilesets, and verify an export.",False
+generate2dmap,extract_platform_strip.py,83676eb42091d217264f19f511c3648425b284b64de193de80b0b65c0cc474d8,"Extract native rectangular platform pieces (left cap, middle variants, right cap) and measure them.",False
+generate2dmap,extract_prop_pack.py,d776e942800bbbc9555d162ccef369941ee1c1ee6293bb1e785e64ba31ad2ef3,"Extract map props from a grid, measured boxes or auto-detected boxes (prop_pack.v2).",False
+generate2dmap,extract_scene_lights.py,a0cdc1953eba0c0c5df388e30624ae3bd47a3e387cd1c32a47daed95b6e12639,"Find the light sources painted into an HD-2D plate, bake a light cookie, and check atmosphere data.",False
+generate2dmap,extract_terrain_tiles.py,1f89445839466da44f19a83fd9c6ba356059d65b1b428b3b279e145f69bad8a3,"Slice a terrain atlas into validated, project-ready tiles.",False
+generate2dmap,forge_av.py,39885fee57cf797ca6e2e91b12583074abe823aff369f68cb06ed3c31842bf80,"Canonical ffmpeg/ffprobe helpers for Agent Sprite Forge (forge_av, API v1).",False
+generate2dmap,forge_core.py,801dcfe8ab856245fba28f0fc222e4b92cddee48793baea6e083b192611f0ecd,Shared core for the Agent Sprite Forge skills (API version 1.2).,False
+generate2dmap,forge_hibit.py,aa95d5bd591d613e7af84825e01757f9a02609db70f39a2b44dda29051e32814,Hi-bit finish: generated art -> real pixel art with a hi-bit studio look.,False
+generate2dmap,forge_index.py,1936f585f7163639b1791fd9b1354a7a0d24c3f45440df70a898bc408918caee,Index everything Agent Sprite Forge made under one folder (forge.asset_index.v1).,False
+generate2dmap,forge_matte.py,b3e0588cb86e6c3ff3023bccf9276123ea94c4d02bd691c4a49b32ccf4bcfc85,Shared chroma keyer for the Agent Sprite Forge skills (API version 1.2).,False
+generate2dmap,forge_nav.py,e50ec3a86b1075c61e91e6f8b8b8ae7081732e60cc87b988ac22e65465021ed7,"Map collision and navigation for every map tool: one blocking set, one rule book.",False
+generate2dmap,forge_pixelgrid.py,8e000d2a82e5314f44a48b067fcb224500b470d8f29f8a55abc7c800d4ab62d4,"Pixel looks: a generated ""pixel art"" picture -> a real 1x sprite, and video frames -> that sprite's own grid.",False
+generate2dmap,forge_schema.py,ac2ce52eade3b1bc6dac15b453f59f8c87463c0d8bc3653c3cb5c6e8fdc83b33,"A JSON Schema Draft 2020-12 evaluator for the forge contracts, standard library only.",False
+generate2dmap,hd2d_bake.py,cba8374be9168d6e227b0500d051212c9bbcee643c84b73806eaa83b88baafd5,"The light of a stage, ready for a page that puts it together anew in every frame. Runs inside Blender (hd2d_page.py",False
+generate2dmap,hd2d_boards.py,2051445c1f7a625e759fe343c049d7190543b3f677ac2327f10767854597e065,"What is written over a playable HD-2D page: words, digits and keys as pictures, and painted boards on true cells.",False
+generate2dmap,hd2d_kit.py,90506e4fb8bc3492fb93b6dac8c78a2a3c7b53b8612bf4c05cbf4985111f3c7e,Building kit for HD-2D stages. Runs inside Blender (hd2d_stage.py starts it); nothing here needs an add-on.,False
+generate2dmap,hd2d_page.py,4ff2020aa997e464028f39c55aaaab00a308f8a026ae17b41b8af00039cd926a,"Turn an HD-2D stage into a fight that is played in a browser: the scene of the film, drawn anew in every frame.",False
+generate2dmap,hd2d_pictures.py,8e94264bbb0f4bf4859070a60473d01a4fae1551dbc5066e5a9f3dfdc9010fa4,Turn paintings and sprites into the pictures an HD-2D stage is built from (hd2d_stage.py uses the folder).,False
+generate2dmap,hd2d_stage.py,311ff2bb4bdbdc53bc6ac37e0526ee5288c209b434b4b7b45c19578366793c96,Build and light an HD-2D stage in Blender: flat pixel figures in a real 3D scene.,False
+generate2dmap,hibit_plate.py,f5d121c1c2fcb84ee25365dd497fbf1df9582938fa453bf9ddd839e81dc6fe3b,"Turn a flat painted background into a hi-bit pixel-art plate (forge_hibit, the hi-bit studio recipe).",False
+generate2dmap,map_bundle.py,50c7508db3c0b755525d0068bfa9115ddd1d7c51b573cdbf6c39a1d249ea06a0,Validate and read playable map bundles (generate2dmap.map_bundle.v2; v1 stays readable).,False
+generate2dmap,map_nav.py,bbac31f9126b68278b6998d6bd890c45d05aeadcbe45eed2b4e1d7a146ed38ff,"Collision and navigation from map-bundle data, with reachability, portal and anchor checks.",False
+generate2dmap,scene_layout_guide.py,aff9477c6a307177f98a8b86d5c31acb27c64b467aa815ac2c5966d303da4276,Turn a planned HD-2D stage into a layout guide image and a prompt block for the plate generator.,False
+generate2dmap,scene_motion.py,1e835ec01577075ec22cf2e2724191fa73b538278b7761a75ab0fc74e535ab2e,"Masked environment motion on a static plate: build a registered loop, then QA the decoded file.",False
+generate2dmap,scene_words.py,8e81ee1c1c264d1e79a19b6bb985befad98a1ba037fe8b3e5f329d9a6260ee19,"The words of a painting for a scene: the technical half is written here, the other half is yours.",False
+generate2dmap,side_view.py,2244a292c8aa4f3dfa225526933396cdfa173dca24cacb2e2df0015e6aa2aba8,"A long lit street for a side-scrolling game out of painted fronts: every front is one painting, its depth and its lights are painted",False
+generate2dmap,side_view_bake.py,8b3862540c18bb66fb7b6dca0434fa1f5c69fb12990805c6f8e2d8aca1544f04,"The light of a long street, worked out once for a page that shows it in every frame. Runs inside Blender (side_view.py bake",False
+generate2dmap,snap_prop_sheet.py,341e8d4119cc4ba3e0982741bd3fa1b6b5fae219423b92cb172e634381e87242,Read the props of a generated pixel-art sheet back on their own grid: real 1x pixel props.,False
+generate2dmap,top_down.py,80defb0c7c9ea4297322a0d2a4e2598aa23a6b0c94973c060a62b6081d638c05,"A living map seen from above, as role-playing games show it, out of paintings: ground, trees, houses and plants are painted by an image",False
+generate2dmap,validate_chunks.py,6c26e971744cac47cbcf41c82812202b4161467e929bf9d8c05272b8f7b06186,"Validate room chunks (generate2dmap.room_chunk.v1): edge sockets, stitching and reachability.",False
+generate2dmap,validate_layout.py,e5caa31bb1750caf8df9b1e1feae63d0fda2dfe8ce70538a389ca1a38ed28bb0,Validate a side-scroll level grammar (generate2dmap.layout.v1) against the controller's physics.,False
+generate2dmap,validate_parallax.py,ed512a524baf376063a411b250d3256eec51074e3b0d9e726690f7441df1935e,Validate native parallax layer images and camera-envelope canvas coverage.,False
+generate2dmap,validate_stage.py,ff4cd9409426e82edd6db56c89b25ad70571985ea5e34b725e6e1af84b340de1,Validate an HD-2D stage (generate2dmap.stage.v1) and solve its battle layout at several screen aspects.,False
+generate2dmedia,cli_media.py,c7eababc550187b076ddda06edfd99ba505caaadddf18815aece2bc9699784c9,"Local Codex, Antigravity and Grok CLI media routes with provenance. Dry-run by default.",False
+generate2dmedia,forge_doctor.py,910c71fdcbfbac89b43a7a9ec998db40a147970817cd6da81be952b586efd13a,Report which Agent Sprite Forge routes are usable on this machine.,False
+generate2dmedia,forge_index.py,1936f585f7163639b1791fd9b1354a7a0d24c3f45440df70a898bc408918caee,Index everything Agent Sprite Forge made under one folder (forge.asset_index.v1).,False
+generate2dmedia,generate_media.py,6a3e1a46ba317f62a8e2e82abc8f00881a14edb40c21fb8e1c5bdd7c6cc41d6c,One-request media API adapter. Dry-run by default; no paid POST retries.,False
+generate2dmedia,media_config.py,3888c4e3eec97f2f9121e660233e70e7bb6c0143f2bf2cde41fb30639fd70097,"API keys, model choices and provider order for the generate2dmedia API routes (owner decision 2026-10-06).",False
+generate2dmedia,media_ledger.py,7ec7933721dc61d3232c35b13973d9545986a7cd6c36180a47060b497af361bc,"Spend ledger, price table and request fingerprints for generate2dmedia.",False
+generate2dmedia,media_mp4.py,ebea1012f70e51dca656758feeb610b7e2fc08283988993d6867a8edc36cd3cc,"Remove the audio from a downloaded MP4 clip, locally, without re-encoding the video.",False
+generate2dmedia,media_providers.py,cfbdd555a5adf460c6601d9e83822dc56015bbe93d8e6baad40fd1a2e133c2a2,Provider adapters behind one interface: the image and video APIs ASF supports (owner request 2026-10-06).,False
+generate2dmedia,route_media.py,0b43af96c51bc8f79e29eda3db4a10b5dbf8ce7fc934caaf1d32356b0dab87ab,One entry point for every generated image or video clip (owner decision 2026-10-06).,False
+generate2dsprite,assemble_frames.py,d7876b906fab3f49aefec5e3d28dd8dc9c20fd88a41eedbf86ae25681a1b69a8,"Assemble full-frame PNGs into lossless frames, an atlas, a timed WebP and animation.json.",False
+generate2dsprite,breakable_parts.py,27f2e69952a027319aa825d700def15160dc61a0440930e4535e062ae7719a95,"Give a finished sprite parts that break off: a horn, an arm, a leg, a door.",False
+generate2dsprite,build_animation_clips.py,36ef673a1b0de86b22c5e35ef3d3c4a1af8f1d6389a97a4530dd117d112a518a,"Package registered, shared-canvas sprite frames into explicit animation clips (manifest v1 or v2).",False
+generate2dsprite,eight_ways.py,9b7bbb78667844d3f7eece38e2d8f8409d29b3a38d650f4af9c9977e9499e0a7,"A small figure that walks in eight directions and stays the same figure: a jointed body of plain solids gives the poses,",False
+generate2dsprite,export_engine.py,c6aa3c2b16b2a587a7de15c8ddfaa37c8e90fec75d07ea66c64253ea9541995e,"Export built sprite clips to engine formats: Aseprite JSON, Godot 4 SpriteFrames and Sprite3D.",True
+generate2dsprite,forge_av.py,39885fee57cf797ca6e2e91b12583074abe823aff369f68cb06ed3c31842bf80,"Canonical ffmpeg/ffprobe helpers for Agent Sprite Forge (forge_av, API v1).",False
+generate2dsprite,forge_core.py,801dcfe8ab856245fba28f0fc222e4b92cddee48793baea6e083b192611f0ecd,Shared core for the Agent Sprite Forge skills (API version 1.2).,True
+generate2dsprite,forge_hibit.py,aa95d5bd591d613e7af84825e01757f9a02609db70f39a2b44dda29051e32814,Hi-bit finish: generated art -> real pixel art with a hi-bit studio look.,False
+generate2dsprite,forge_index.py,1936f585f7163639b1791fd9b1354a7a0d24c3f45440df70a898bc408918caee,Index everything Agent Sprite Forge made under one folder (forge.asset_index.v1).,False
+generate2dsprite,forge_matte.py,b3e0588cb86e6c3ff3023bccf9276123ea94c4d02bd691c4a49b32ccf4bcfc85,Shared chroma keyer for the Agent Sprite Forge skills (API version 1.2).,False
+generate2dsprite,forge_palette.py,6dbc1164e7bea2631fd776f01e76846a5f083f29dd54dc730c455bf5137083ed,Shared OKLab palette library for the Agent Sprite Forge skills (API version 1).,False
+generate2dsprite,forge_pixelgrid.py,8e000d2a82e5314f44a48b067fcb224500b470d8f29f8a55abc7c800d4ab62d4,"Pixel looks: a generated ""pixel art"" picture -> a real 1x sprite, and video frames -> that sprite's own grid.",False
+generate2dsprite,fx_pixelfx.py,e9e0e2bb94a13bfb6f28b8e91e93b15247e108f0b9eb5da122e7d4338a5401f4,"Pixel-art FX from pixelfx for hibit games: list its effects, render one into game-ready frames.",False
+generate2dsprite,generate2dsprite.py,c5ce906fc5ffe2257a9bb4422663b2ee1fbed3878bdefd9b7c89ead113a4d62c,Build sprite prompts and postprocess generated sprite sheets locally.,False
+generate2dsprite,hibit_fx.py,ed4fd611e825251ee9f8a1d7393de3e4de6a45db2fea6124927082b120e4d5c5,Hibit FX from the image route (FX route B): registered FX frames -> hi-bit pixel-art FX.,False
+generate2dsprite,key_poses.py,4e6b029ae7eb5a730f35ed5d436e5889cd5e698fa2650eb13b60e30a409e00ef,"Key poses for a detailed pixel figure: a body that really moves, and every drawing painted with full care.",False
+generate2dsprite,living_idle.py,93d79c13dbfa66b876d5144b511c55148571554301cd301046364467a6db5477,"An idle in which the whole body breathes: painted drawings, and on them the parts of the finished sprite that must stay as they are.",False
+generate2dsprite,make_anchor_layout.py,f7132b6c1d621bcbdaf66486d9ebb4571fff79ff57350e4cab5c239f34be22de,"Repeat an accepted character into a fixed template: magenta RGB by default,",False
+generate2dsprite,make_layout_guide.py,e42ae974cb5b0b6eedf2f9727685cd83a24c8f283eb815a83c27eaf9c24be5e1,Create a layout-only guide image for sprite sheet generation.,False
+generate2dsprite,master_still.py,9cd471ea6e07264a7c00427ea2b3d25fe9fc1eb339acafe6a74956370d1e649f,One approved master still: the step every character animation starts from.,False
+generate2dsprite,painted_motion.py,4f4c2ed6bf41732c4eaa6a604e6656df073665bb69e75b1ff58ac23d57a1ca62,"A whole move out of one finished sprite and words: an image model draws the key moments, then what lies between them.",False
+generate2dsprite,palette_tool.py,2fe0f5ce57ac24295192e1fec96ade8a1aec50e1d5da19f3eb17327351ef7829,"Game palettes in OKLab: build, apply, lock, LUTs, variants and clip quantizing.",False
+generate2dsprite,pixel_edit.py,dd1effabc56fb2b8e0680029789e49a72c9302fc9ef98aa7c17842f42028358e,"Repair a pixel drawing cell by cell, as text: an agent that cannot hold a pencil can still read letters and type them.",False
+generate2dsprite,pixel_look.py,8a840dbeaf95e4e75bba2026c955508cc04a4084ed601e3fbed8865e074a8978,"A character as a real 1x pixel sprite that follows a reference picture, and what is made from that sprite.",False
+generate2dsprite,pixel_reduce.py,bd664737a29c6ea2ad4dd4b611d2f810738c75f9c0c1f3d74bc444182e8560c0,Reduce an upscaled pixel-art image to its logical pixels on an OKLab palette.,False
+generate2dsprite,plan_guide.py,98182a406f3393619cb9e0af9dd5495a49217437e273c9b53beabc58c8a20ce9,Plan a sprite sheet for the host image tool and draw a layout and pose guide (opt-in).,False
+generate2dsprite,scale_frames.py,e9ba5a47f5b6f6ffb2f418d0b369d24f574b38f0207872a5fec27862cfa0dc6e,Scale and register the frames of one action on one canvas (generate2dsprite.scale_frames.v1).,False
+generate2dsprite,sheet_qc.py,a530b57eb3336e84b41e01de30f3a96d2c5eefacb7df6f1a301da560fba76423,Generation-side QC for sprite sheets and frame sets (generate2dsprite.sheet_qc.v1).,False
+generate2dsprite,solid_forms.py,de17e2d752ccfa84b19f99c8da0feec47d1101cb4a3b21434d4a37b7aea7da7e,"Hard things that turn, break and take light from any side: the form built from plain solids, its skin painted once.",False
+video2dsprite,animation_review.py,d8ce22bd854e864d0468d58d342bbd3b9a51589f201b2a61fe1ba01b62f708bb,"Offline, non-destructive frame review and explicit interval export.",False
+video2dsprite,colour_lock.py,5c6f5d0006dea56b40c389b5dca86d44030ac5263e317cf0d4d62f449d29544a,Colour lock: keep every design colour of a generated clip on the master still's colours (OKLab).,False
+video2dsprite,engine_export.py,f4e754f88a7f094e18955188d1cd2176edaa417f13565c1530a411f289a97d6b,Fixed-canvas animation packaging and transport verification (animation.json 3.0).,False
+video2dsprite,finish_frames.py,730b2b50fe0870dfddf9063b202660673bb1d1bf1123711b56bc7e5b4ee4dbcd,Finish registered clips into game-ready frames: HD (the default) or pixel art.,False
+video2dsprite,forge_av.py,39885fee57cf797ca6e2e91b12583074abe823aff369f68cb06ed3c31842bf80,"Canonical ffmpeg/ffprobe helpers for Agent Sprite Forge (forge_av, API v1).",False
+video2dsprite,forge_core.py,801dcfe8ab856245fba28f0fc222e4b92cddee48793baea6e083b192611f0ecd,Shared core for the Agent Sprite Forge skills (API version 1.2).,False
+video2dsprite,forge_hibit.py,aa95d5bd591d613e7af84825e01757f9a02609db70f39a2b44dda29051e32814,Hi-bit finish: generated art -> real pixel art with a hi-bit studio look.,False
+video2dsprite,forge_index.py,1936f585f7163639b1791fd9b1354a7a0d24c3f45440df70a898bc408918caee,Index everything Agent Sprite Forge made under one folder (forge.asset_index.v1).,False
+video2dsprite,forge_matte.py,b3e0588cb86e6c3ff3023bccf9276123ea94c4d02bd691c4a49b32ccf4bcfc85,Shared chroma keyer for the Agent Sprite Forge skills (API version 1.2).,False
+video2dsprite,forge_palette.py,6dbc1164e7bea2631fd776f01e76846a5f083f29dd54dc730c455bf5137083ed,Shared OKLab palette library for the Agent Sprite Forge skills (API version 1).,False
+video2dsprite,forge_pixelgrid.py,8e000d2a82e5314f44a48b067fcb224500b470d8f29f8a55abc7c800d4ab62d4,"Pixel looks: a generated ""pixel art"" picture -> a real 1x sprite, and video frames -> that sprite's own grid.",False
+video2dsprite,forge_schema.py,ac2ce52eade3b1bc6dac15b453f59f8c87463c0d8bc3653c3cb5c6e8fdc83b33,"A JSON Schema Draft 2020-12 evaluator for the forge contracts, standard library only.",False
+video2dsprite,gait_loop.py,b1ffcbe89afb9ca5ea3993c67d4acf28137761a3a5797fdd4f2442de519c8278,"Choose a loop from keyed RGBA frames: gait cycles (walk, run), idle and hover loops.",False
+video2dsprite,pixel_motion.py,472d8b42b38f12339aec871cb8e8b13b66e6b4cf59ac922ff2e2e36d60a63ad5,Motion for a 1x pixel sprite: the frames of an image-to-video clip put back on the sprite's own grid and palette.,False
+video2dsprite,prepare_i2v_input.py,f335d316c9f9ce0c1b980da7f22a9ecc44f6c149dc27aef8992456ce68c6c7e3,Prepare an image-to-video input that can be registered by construction.,False
+video2dsprite,preview_gif.py,f052cc5025857b864538b42c770365846220351ac43be3accb751af46505fbd3,Write a looping preview GIF from finished sprite frames.,False
+video2dsprite,register_clip.py,2b08141df16b1ca3ce7c12d6314f266a4cad063bfddd514a63fbcb3b321ae382,"Register image-to-video clips by construction, and judge raw takes.",False
+video2dsprite,retime.py,922c4d35494e2e8cca045b08780bec28dce8268ae2926d1812639023bb393da4,Retime selected source frames into a playback timeline (forge-frame-selection/v2).,False
+video2dsprite,sprite_set.py,274c759806b6be77130a57af6463aa637cb98763d1e2a220bd99fc0b671e7708,"One approved still in, a whole game-ready sprite set out.",False
+video2dsprite,validate_animation.py,0b7460742e78fb3e4c2c43bd8da16e7a59bf815db13d4fae2f7600ce4aa633da,Validate packaged animations against the runtime contract (animation.json 3.0; 2.0 read-only).,False
+video2dsprite,video2dsprite.py,73edf8eccef4be8569bd0563f904e194d5fd42d5f3ced7191db353d78366563e,Postprocess generated or supplied video into registered 2D animation assets.,False

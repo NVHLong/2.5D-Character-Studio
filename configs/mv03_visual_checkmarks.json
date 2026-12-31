@@ -1,0 +1,45 @@
+{
+  "schema_version": "mv03-visual-checkmarks.v1",
+  "purpose": "Independent visual reference checkmarks placed directly on clean source coordinate grids BEFORE comparing against M0.5 model predictions. These are visual reference checks with explicit uncertainty bounds, NOT clinical/anatomical ground truth.",
+  "body_side_convention": "character_body_visible_side (frontal: character left_* is viewer RIGHT +x; character right_* is viewer LEFT -x)",
+  "sources": {
+    "front": {
+      "path": "fixtures/front.png",
+      "dims": [349, 887],
+      "char_height_px": 788.0,
+      "landmarks": {
+        "right_shoulder": {"xy": [118.0, 208.0], "uncertainty_px": 6.0, "visibility": "visible_visual_feature", "note_vi": "Đỉnh khớp vai phải nhân vật (-x) sát đường khoét nách áo."},
+        "left_shoulder":  {"xy": [245.0, 208.0], "uncertainty_px": 6.0, "visibility": "visible_visual_feature", "note_vi": "Đỉnh khớp vai trái nhân vật (+x) sát đường khoét nách áo."},
+        "right_elbow":    {"xy": [84.0, 314.0],  "uncertainty_px": 6.0, "visibility": "visible_visual_feature", "note_vi": "Nếp gấp khuỷu tay phải (-x) phía trên giáp da."},
+        "left_elbow":     {"xy": [279.0, 314.0], "uncertainty_px": 6.0, "visibility": "visible_visual_feature", "note_vi": "Nếp gấp khuỷu tay trái (+x) phía trên giáp da."},
+        "right_wrist":    {"xy": [46.0, 405.0],  "uncertainty_px": 4.5, "visibility": "visible_visual_feature", "note_vi": "Mép dưới giáp da cổ tay phải (-x)."},
+        "left_wrist":     {"xy": [317.0, 405.0], "uncertainty_px": 4.5, "visibility": "visible_visual_feature", "note_vi": "Mép dưới giáp da cổ tay trái (+x)."},
+        "right_hip":      {"xy": [145.0, 425.0], "uncertainty_px": 16.0, "visibility": "occluded_by_skirt", "note_vi": "Khớp hông phải bị tà áo che; chỉ ước lượng vùng bất định rộng."},
+        "left_hip":       {"xy": [218.0, 425.0], "uncertainty_px": 16.0, "visibility": "occluded_by_skirt", "note_vi": "Khớp hông trái bị tà áo che; chỉ ước lượng vùng bất định rộng."},
+        "right_knee":     {"xy": [115.0, 588.0], "uncertainty_px": 10.0, "visibility": "low_contrast_dark_tights", "note_vi": "Vùng gối phải trên quần bó tối màu (tương phản thấp)."},
+        "left_knee":      {"xy": [248.0, 588.0], "uncertainty_px": 10.0, "visibility": "low_contrast_dark_tights", "note_vi": "Vùng gối trái trên quần bó tối màu (tương phản thấp)."},
+        "right_ankle":    {"xy": [69.0, 772.0],  "uncertainty_px": 10.0, "visibility": "occluded_by_boot", "note_vi": "Cổ chân phải nằm trong thân ủng da."},
+        "left_ankle":     {"xy": [295.0, 772.0], "uncertainty_px": 10.0, "visibility": "occluded_by_boot", "note_vi": "Cổ chân trái nằm trong thân ủng da."}
+      }
+    },
+    "apose": {
+      "path": "runs/mv-01/20261230-mv01-final/run_1/normalized/apose.png",
+      "dims": [960, 1600],
+      "char_height_px": 1387.0,
+      "landmarks": {
+        "right_shoulder": {"xy": [348.0, 396.0], "uncertainty_px": 10.0, "visibility": "visible_visual_feature", "note_vi": "Đỉnh khớp vai phải nhân vật (-x) sát đường khoét nách áo."},
+        "left_shoulder":  {"xy": [614.0, 396.0], "uncertainty_px": 10.0, "visibility": "visible_visual_feature", "note_vi": "Đỉnh khớp vai trái nhân vật (+x) sát đường khoét nách áo."},
+        "right_elbow":    {"xy": [276.0, 578.0], "uncertainty_px": 10.0, "visibility": "visible_visual_feature", "note_vi": "Nếp gấp khuỷu tay phải (-x) phía trên giáp da."},
+        "left_elbow":     {"xy": [688.0, 578.0], "uncertainty_px": 10.0, "visibility": "visible_visual_feature", "note_vi": "Nếp gấp khuỷu tay trái (+x) phía trên giáp da."},
+        "right_wrist":    {"xy": [199.0, 740.0], "uncertainty_px": 7.0,  "visibility": "visible_visual_feature", "note_vi": "Mép dưới giáp da cổ tay phải (-x)."},
+        "left_wrist":     {"xy": [762.0, 740.0], "uncertainty_px": 7.0,  "visibility": "visible_visual_feature", "note_vi": "Mép dưới giáp da cổ tay trái (+x)."},
+        "right_hip":      {"xy": [415.0, 790.0], "uncertainty_px": 28.0, "visibility": "occluded_by_skirt", "note_vi": "Khớp hông phải bị tà áo che; chỉ ước lượng vùng bất định rộng."},
+        "left_hip":       {"xy": [548.0, 790.0], "uncertainty_px": 28.0, "visibility": "occluded_by_skirt", "note_vi": "Khớp hông trái bị tà áo che; chỉ ước lượng vùng bất định rộng."},
+        "right_knee":     {"xy": [369.0, 1052.0], "uncertainty_px": 16.0, "visibility": "low_contrast_dark_tights", "note_vi": "Vùng gối phải trên quần bó tối màu (tương phản thấp)."},
+        "left_knee":      {"xy": [596.0, 1052.0], "uncertainty_px": 16.0, "visibility": "low_contrast_dark_tights", "note_vi": "Vùng gối trái trên quần bó tối màu (tương phản thấp)."},
+        "right_ankle":    {"xy": [328.0, 1365.0], "uncertainty_px": 18.0, "visibility": "occluded_by_boot", "note_vi": "Cổ chân phải nằm trong thân ủng da."},
+        "left_ankle":     {"xy": [635.0, 1365.0], "uncertainty_px": 18.0, "visibility": "occluded_by_boot", "note_vi": "Cổ chân trái nằm trong thân ủng da."}
+      }
+    }
+  }
+}

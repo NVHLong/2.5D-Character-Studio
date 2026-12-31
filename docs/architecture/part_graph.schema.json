@@ -1,0 +1,319 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://2.5d-character-studio.local/schemas/part_graph.schema.json",
+  "title": "Universal Part Graph Contract v0.1.0",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "asset",
+    "resources",
+    "parts",
+    "relations",
+    "repairs",
+    "checks"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "id",
+        "pipeline",
+        "source_sha256",
+        "canvas_px",
+        "pixel_to_viewport",
+        "viewport_to_pixel"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "pipeline": {
+          "type": "string",
+          "enum": ["character", "creature", "object", "environment"]
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        },
+        "canvas_px": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "integer", "minimum": 1 }
+        },
+        "coord_convention": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "pixel_to_viewport": { "$ref": "#/$defs/affine2d" },
+        "viewport_to_pixel": { "$ref": "#/$defs/affine2d" }
+      }
+    },
+    "resources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": ["path", "sha256", "kind", "size_px", "coord_space"],
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "sha256": { "type": "string", "pattern": "^[0-9a-fA-F]{64}$" },
+          "kind": {
+            "type": "string",
+            "enum": ["rgba", "mask", "depth", "reference", "json", "mesh"]
+          },
+          "size_px": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": { "type": "integer", "minimum": 1 }
+          },
+          "coord_space": { "type": "string", "minLength": 1 },
+          "view_id": { "type": ["string", "null"] },
+          "view_transform": {
+            "anyOf": [{ "$ref": "#/$defs/affine2d" }, { "type": "null" }]
+          },
+          "align_error_px": { "type": ["number", "null"], "minimum": 0.0 }
+        }
+      }
+    },
+    "parts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "id",
+          "role",
+          "parent_id",
+          "visible_mask",
+          "protected_mask",
+          "regions",
+          "anchors",
+          "evidence",
+          "confidence",
+          "review_state"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "role": { "type": "string", "minLength": 1 },
+          "parent_id": { "type": ["string", "null"] },
+          "visible_mask": { "type": ["string", "null"] },
+          "protected_mask": { "type": ["string", "null"] },
+          "regions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true,
+              "required": ["id", "mask", "material", "motion", "bindings"],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "mask": { "type": ["string", "null"] },
+                "material": { "type": "string", "minLength": 1 },
+                "motion": {
+                  "type": "string",
+                  "enum": ["rigid", "weighted", "chain", "cloth", "membrane", "static", "unknown"]
+                },
+                "elasticity": { "type": ["number", "null"], "minimum": 0.0, "maximum": 1.0 },
+                "bindings": { "type": "array", "items": { "type": "object", "additionalProperties": true } }
+              }
+            }
+          },
+          "anchors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true,
+              "required": ["id", "xy", "space", "evidence", "confidence"],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "xy": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "items": { "type": "number" }
+                    },
+                    { "type": "null" }
+                  ]
+                },
+                "space": { "type": "string", "minLength": 1 },
+                "evidence": { "type": "array", "items": { "type": "string" } },
+                "confidence": { "$ref": "#/$defs/confidence" }
+              }
+            }
+          },
+          "evidence": { "type": "array", "items": { "type": "string" } },
+          "confidence": { "$ref": "#/$defs/confidence" },
+          "review_state": {
+            "type": "string",
+            "enum": ["auto", "verified", "review", "unknown"]
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "id",
+          "kind",
+          "from",
+          "to",
+          "roi_mask",
+          "view_id",
+          "time_span",
+          "evidence",
+          "confidence"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "kind": {
+            "type": "string",
+            "enum": ["occludes", "attaches", "contact", "unknown"]
+          },
+          "from": { "type": "string", "minLength": 1 },
+          "to": { "type": "string", "minLength": 1 },
+          "roi_mask": { "type": ["string", "null"] },
+          "roi_box_xyxy": {
+            "anyOf": [
+              {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": { "type": "number" }
+              },
+              { "type": "null" }
+            ]
+          },
+          "view_id": { "type": ["string", "null"] },
+          "time_span": {
+            "anyOf": [
+              {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": { "type": "number" }
+              },
+              { "type": "null" }
+            ]
+          },
+          "evidence": { "type": "array", "items": { "type": "string" } },
+          "confidence": { "$ref": "#/$defs/confidence" }
+        }
+      }
+    },
+    "repairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "id",
+          "target_part_id",
+          "allowed_mask",
+          "expected_reveal_mask",
+          "filled_mask",
+          "rgba_resource",
+          "method",
+          "source",
+          "params",
+          "confidence",
+          "decision",
+          "reason"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "target_part_id": { "type": "string", "minLength": 1 },
+          "allowed_mask": { "type": ["string", "null"] },
+          "expected_reveal_mask": { "type": ["string", "null"] },
+          "filled_mask": { "type": ["string", "null"] },
+          "rgba_resource": { "type": ["string", "null"] },
+          "method": { "type": "string", "minLength": 1 },
+          "source": { "type": "string", "minLength": 1 },
+          "params": { "type": "object", "additionalProperties": true },
+          "confidence": { "$ref": "#/$defs/confidence" },
+          "decision": {
+            "type": "string",
+            "enum": ["accepted", "rejected", "review"]
+          },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "code",
+          "status",
+          "reason",
+          "unit",
+          "denominator",
+          "threshold",
+          "timestamp",
+          "evidence",
+          "image_links",
+          "trace_links"
+        ],
+        "properties": {
+          "code": { "type": "string", "minLength": 1 },
+          "status": {
+            "type": "string",
+            "enum": ["pass", "fail", "review", "not_applicable"]
+          },
+          "reason": { "type": "string" },
+          "unit": { "type": "string" },
+          "value": { "type": ["number", "null"] },
+          "denominator": { "type": ["number", "null"] },
+          "threshold": { "type": ["number", "string", "null"] },
+          "timestamp": { "type": "string" },
+          "evidence": { "type": "array", "items": { "type": "string" } },
+          "image_links": { "type": "array", "items": { "type": "string" } },
+          "trace_links": { "type": "array", "items": { "type": "string" } },
+          "tool_version": { "type": ["string", "null"] },
+          "config_sha256": { "type": ["string", "null"] },
+          "input_sha256": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "unresolved_mask": { "type": ["string", "null"] },
+    "foreground_domain_mask": { "type": ["string", "null"] }
+  },
+  "$defs": {
+    "confidence": {
+      "anyOf": [
+        { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        { "type": "null" }
+      ]
+    },
+    "affine2d": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["scale", "offset"],
+      "properties": {
+        "scale": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "number", "exclusiveMinimum": 0.0 }
+        },
+        "offset": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "number" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,570 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M0.5 unified observations",
+  "type": "object",
+  "properties": {
+    "fusion": {
+      "type": "object",
+      "required": ["before","prior_review","parts","joints","source","extra","vitpose","code"],
+      "properties": {
+        "before": {"type": "object", "required": ["single","total"]},
+        "prior_review": {"type": "object", "required": ["matched"]},
+        "parts": {"type": "object", "additionalProperties": {
+          "type": "object", "required": ["added","source"],
+          "properties": {"added":{"type":"integer","minimum":0},"source":{"enum":["surfaces","surfaces+segformer+modnet","geometry","fusion"]}}
+        }},
+        "joints": {"type": "object", "additionalProperties": {
+          "type": "object", "required": ["selected","method","dwpose","vitpose","separation"],
+          "properties": {
+            "dwpose":{"$ref":"#/$defs/point"},
+            "vitpose":{"$ref":"#/$defs/point"},
+            "selected":{"anyOf":[{"type":"null"},{"$ref":"#/$defs/point"}]}
+          }
+        }}
+      }
+    },
+    "ownership": {
+      "type": "object",
+      "required": ["palette", "audit", "core", "code_sha256"],
+      "properties": {
+        "palette": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{6}$"}},
+        "audit": {"type": "object", "required": ["before","after","contacts","order_after","order_checks","contested_remaining"]},
+        "core": {"type": "object"},
+        "code_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "version": {
+      "const": "0.5.1"
+    },
+    "inputs": {
+      "type": "object",
+      "properties": {
+        "baseline": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "arms": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "details": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "visibility": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "baseline",
+        "arms",
+        "details",
+        "visibility"
+      ]
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "0.5.0"
+        }
+      },
+      "required": [
+        "version"
+      ]
+    },
+    "arms": {
+      "type": "object",
+      "properties": {
+        "analysis_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "estimates": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "upper": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "abstained": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "analysis_sha256",
+        "estimates",
+        "upper",
+        "abstained"
+      ]
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "analysis_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "arms_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "prompts": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "analysis_sha256",
+        "arms_sha256",
+        "prompts"
+      ]
+    },
+    "visibility": {
+      "type": "object",
+      "properties": {
+        "analysis_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "arms_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "details_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "joints": {
+          "type": "object",
+          "properties": {
+            "left_wrist": {
+              "type": "object",
+              "properties": {
+                "xy": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "raw": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "method": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "xy",
+                "raw",
+                "method"
+              ]
+            },
+            "left_ankle": {
+              "type": "object",
+              "properties": {
+                "xy": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "raw": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "method": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "xy",
+                "raw",
+                "method"
+              ]
+            },
+            "left_knee": {
+              "type": "object",
+              "properties": {
+                "xy": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "raw": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "method": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "xy",
+                "raw",
+                "method"
+              ]
+            },
+            "right_wrist": {
+              "type": "object",
+              "properties": {
+                "xy": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "raw": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "method": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "xy",
+                "raw",
+                "method"
+              ]
+            },
+            "right_ankle": {
+              "type": "object",
+              "properties": {
+                "xy": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "raw": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "method": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "xy",
+                "raw",
+                "method"
+              ]
+            },
+            "right_knee": {
+              "type": "object",
+              "properties": {
+                "xy": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "raw": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "method": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "xy",
+                "raw",
+                "method"
+              ]
+            }
+          },
+          "required": [
+            "left_wrist",
+            "left_ankle",
+            "left_knee",
+            "right_wrist",
+            "right_ankle",
+            "right_knee"
+          ]
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "pair": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 2,
+                "maxItems": 2,
+                "uniqueItems": true
+              },
+              "front": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "contact_box": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "contact_px": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "reason": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "hypothesis",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "pair",
+              "front",
+              "contact_box",
+              "contact_px",
+              "reason",
+              "status"
+            ]
+          }
+        }
+      },
+      "required": [
+        "analysis_sha256",
+        "arms_sha256",
+        "details_sha256",
+        "joints",
+        "relations"
+      ]
+    },
+    "masks": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "stage": {
+            "enum": [
+              "baseline",
+              "details",
+              "visibility",
+              "arms",
+              "derived",
+              "ownership"
+            ]
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+\\.png$"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "area": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "stage",
+          "path",
+          "enabled",
+          "area"
+        ]
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "level": {
+            "enum": [
+              "review",
+              "resolved",
+              "unresolved"
+            ]
+          },
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "message": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "level",
+          "targets",
+          "message"
+        ]
+      }
+    }
+  },
+  "$defs": {"point":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"number"}}},
+  "required": [
+    "version",
+    "inputs",
+    "files",
+    "baseline",
+    "arms",
+    "details",
+    "visibility",
+    "masks",
+    "conflicts"
+  ]
+}
