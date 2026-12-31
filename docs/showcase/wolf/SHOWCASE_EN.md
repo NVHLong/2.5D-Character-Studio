@@ -1,5 +1,7 @@
 # From a Dark-Background Sheet to Blinking & Waving Chibi Wolf in Godot | Wolf Lab
 
+**WOLF-01 FIX4** · [Tiếng Việt](../wolf-fix4/README.md) · [English](../wolf-fix4/SHOWCASE_EN.md)
+
 
 [Tiếng Việt](README.md)
 

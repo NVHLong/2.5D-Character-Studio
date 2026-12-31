@@ -1,5 +1,7 @@
 # 2.5D Character Studio
 
+**WOLF-01 FIX4** · [Tiếng Việt](docs/showcase/wolf-fix4/README.md) · [English](docs/showcase/wolf-fix4/SHOWCASE_EN.md)
+
 Offline desktop tool built with **Godot 4.7.2** and a local **Python CPU** worker: take a single full-body character PNG (or a 4-view turnaround sheet), decompose semantic body and outfit layers, reconstruct hidden joint and clothing areas, build weighted triangle meshes, and inspect rigged motion side by side with zero cloud uploads.
 
 ![2.5D Character Studio Overview](docs/showcase/studio/00_cover_25d_studio_16x9.webp)

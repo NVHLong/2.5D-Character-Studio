@@ -1,5 +1,7 @@
 # Từ ảnh ghép nền đen đến nhân vật sói Chibi chớp mắt & vẫy chào trong Godot | Wolf Lab
 
+**WOLF-01 FIX4** · [Tiếng Việt](../wolf-fix4/README.md) · [English](../wolf-fix4/SHOWCASE_EN.md)
+
 
 [English](SHOWCASE_EN.md)
 
